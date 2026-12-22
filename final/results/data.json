@@ -1,0 +1,361 @@
+{
+  "topic": "iot11-285400c1c1",
+  "raw": 180,
+  "windows": [
+    {
+      "start": 1797334640,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 21.56,
+      "low_c": 21,
+      "high_c": 22.1,
+      "last_c": 22.1
+    },
+    {
+      "start": 1797334640,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 24.88,
+      "low_c": 24.7,
+      "high_c": 25,
+      "last_c": 25
+    },
+    {
+      "start": 1797334640,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 26.48,
+      "low_c": 26.1,
+      "high_c": 26.8,
+      "last_c": 26.1
+    },
+    {
+      "start": 1797334645,
+      "sensor": "A",
+      "n": 4,
+      "mean_c": 22.58,
+      "low_c": 22.3,
+      "high_c": 22.8,
+      "last_c": 22.8
+    },
+    {
+      "start": 1797334645,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 24.78,
+      "low_c": 24.5,
+      "high_c": 25,
+      "last_c": 24.5
+    },
+    {
+      "start": 1797334645,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 25.28,
+      "low_c": 24.7,
+      "high_c": 25.8,
+      "last_c": 24.7
+    },
+    {
+      "start": 1797334650,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 22.94,
+      "low_c": 22.8,
+      "high_c": 23,
+      "last_c": 22.8
+    },
+    {
+      "start": 1797334650,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 23.82,
+      "low_c": 23.3,
+      "high_c": 24.3,
+      "last_c": 23.3
+    },
+    {
+      "start": 1797334650,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 23.94,
+      "low_c": 23.5,
+      "high_c": 24.4,
+      "last_c": 23.5
+    },
+    {
+      "start": 1797334655,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 22.28,
+      "low_c": 21.8,
+      "high_c": 22.7,
+      "last_c": 21.8
+    },
+    {
+      "start": 1797334655,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 27.12,
+      "low_c": 21.9,
+      "high_c": 35,
+      "last_c": 21.9
+    },
+    {
+      "start": 1797334655,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 23.12,
+      "low_c": 23,
+      "high_c": 23.3,
+      "last_c": 23
+    },
+    {
+      "start": 1797334660,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 21,
+      "low_c": 20.4,
+      "high_c": 21.6,
+      "last_c": 20.4
+    },
+    {
+      "start": 1797334660,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 21.36,
+      "low_c": 21.1,
+      "high_c": 21.7,
+      "last_c": 21.1
+    },
+    {
+      "start": 1797334660,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 23.22,
+      "low_c": 23,
+      "high_c": 23.5,
+      "last_c": 23.5
+    },
+    {
+      "start": 1797334665,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 19.72,
+      "low_c": 19.3,
+      "high_c": 20.2,
+      "last_c": 19.3
+    },
+    {
+      "start": 1797334665,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 21.06,
+      "low_c": 21,
+      "high_c": 21.2,
+      "last_c": 21.2
+    },
+    {
+      "start": 1797334665,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 24.18,
+      "low_c": 23.7,
+      "high_c": 24.7,
+      "last_c": 24.7
+    },
+    {
+      "start": 1797334670,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 19.06,
+      "low_c": 19,
+      "high_c": 19.2,
+      "last_c": 19
+    },
+    {
+      "start": 1797334670,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 21.72,
+      "low_c": 21.3,
+      "high_c": 22.2,
+      "last_c": 22.2
+    },
+    {
+      "start": 1797334670,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 25.56,
+      "low_c": 25,
+      "high_c": 26.1,
+      "last_c": 26.1
+    },
+    {
+      "start": 1797334675,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 19.36,
+      "low_c": 19.1,
+      "high_c": 19.7,
+      "last_c": 19.7
+    },
+    {
+      "start": 1797334675,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 23,
+      "low_c": 22.4,
+      "high_c": 23.6,
+      "last_c": 23.6
+    },
+    {
+      "start": 1797334675,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 26.64,
+      "low_c": 26.3,
+      "high_c": 26.9,
+      "last_c": 26.9
+    },
+    {
+      "start": 1797334680,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 20.44,
+      "low_c": 19.9,
+      "high_c": 21,
+      "last_c": 21
+    },
+    {
+      "start": 1797334680,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 24.28,
+      "low_c": 23.8,
+      "high_c": 24.7,
+      "last_c": 24.7
+    },
+    {
+      "start": 1797334680,
+      "sensor": "C",
+      "n": 4,
+      "mean_c": 26.92,
+      "low_c": 26.8,
+      "high_c": 27,
+      "last_c": 26.8
+    },
+    {
+      "start": 1797334685,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 21.82,
+      "low_c": 21.3,
+      "high_c": 22.3,
+      "last_c": 22.3
+    },
+    {
+      "start": 1797334685,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 24.94,
+      "low_c": 24.8,
+      "high_c": 25,
+      "last_c": 25
+    },
+    {
+      "start": 1797334685,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 28.02,
+      "low_c": 25.8,
+      "high_c": 35,
+      "last_c": 25.8
+    },
+    {
+      "start": 1797334690,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 22.78,
+      "low_c": 22.5,
+      "high_c": 23,
+      "last_c": 23
+    },
+    {
+      "start": 1797334690,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 24.64,
+      "low_c": 24.3,
+      "high_c": 24.9,
+      "last_c": 24.3
+    },
+    {
+      "start": 1797334690,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 25,
+      "low_c": 24.4,
+      "high_c": 25.6,
+      "last_c": 24.4
+    },
+    {
+      "start": 1797334695,
+      "sensor": "A",
+      "n": 5,
+      "mean_c": 22.88,
+      "low_c": 22.7,
+      "high_c": 23,
+      "last_c": 22.7
+    },
+    {
+      "start": 1797334695,
+      "sensor": "B",
+      "n": 5,
+      "mean_c": 23.56,
+      "low_c": 23,
+      "high_c": 24.1,
+      "last_c": 23
+    },
+    {
+      "start": 1797334695,
+      "sensor": "C",
+      "n": 5,
+      "mean_c": 23.72,
+      "low_c": 23.3,
+      "high_c": 24.2,
+      "last_c": 23.3
+    }
+  ],
+  "alerts": [
+    {
+      "ts": 1797334657,
+      "sensor": "B",
+      "c": 35.0
+    },
+    {
+      "ts": 1797334658,
+      "sensor": "B",
+      "c": 33.0
+    },
+    {
+      "ts": 1797334687,
+      "sensor": "C",
+      "c": 35
+    }
+  ],
+  "rejected": [
+    {
+      "ts": 1797334649,
+      "sensor": "A",
+      "unit": "C",
+      "value": 95
+    },
+    {
+      "ts": 1797334681,
+      "sensor": "C",
+      "unit": "C",
+      "value": 95
+    }
+  ]
+}

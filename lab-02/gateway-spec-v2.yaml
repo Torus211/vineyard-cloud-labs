@@ -1,0 +1,88 @@
+openapi: 3.0.0
+info:
+  title: Vineyard API
+  version: 2.0.0
+x-yc-apigateway:
+  validator:
+    validateRequestParameters: true
+paths:
+  /weather:
+    get:
+      parameters:
+        - name: region
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [anapa, rostov, stavropol, simferopol, derbent, all]
+        - name: source
+          in: query
+          schema:
+            type: string
+            enum: [all, openmeteo, yandex]
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: YOUR_FUNCTION_ID_1
+        service_account_id: YOUR_SERVICE_ACCOUNT_ID
+        tag: "$latest"
+      responses:
+        '200':
+          description: Success
+        '400':
+          description: Invalid parameters
+  /advice:
+    get:
+      parameters:
+        - name: region
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [anapa, rostov, stavropol, simferopol, derbent]
+        - name: variety
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [Cabernet Sauvignon, Merlot, Riesling, Chardonnay, Pinot Noir]
+        - name: temperature
+          in: query
+          schema:
+            type: number
+            enum: [0.3, 0.7]
+        - name: phase
+          in: query
+          schema:
+            type: string
+            enum: [flowering, ripening, dormancy]
+        - name: temp
+          in: query
+          schema:
+            type: number
+        - name: precip
+          in: query
+          schema:
+            type: number
+        - name: wind
+          in: query
+          schema:
+            type: number
+        - name: soil_temp
+          in: query
+          schema:
+            type: number
+        - name: mode
+          in: query
+          schema:
+            type: string
+            enum: [database, manual]
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: YOUR_FUNCTION_ID_2
+        service_account_id: YOUR_SERVICE_ACCOUNT_ID
+        tag: "$latest"
+      responses:
+        '200':
+          description: Success
+        '400':
+          description: Invalid parameters

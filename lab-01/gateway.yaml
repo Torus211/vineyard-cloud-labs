@@ -1,0 +1,30 @@
+openapi: 3.0.0
+info:
+  title: Weather Lab API
+  version: 1.0.0
+paths:
+  /weather:
+    get:
+      parameters:
+        - name: city
+          in: query
+          schema:
+            type: string
+            default: Moscow
+        - name: source
+          in: query
+          schema:
+            type: string
+            default: yandex
+        - name: forecast_days
+          in: query
+          schema:
+            type: integer
+            default: 3
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: YOUR_FUNCTION_ID_1
+        tag: '$latest'
+      responses:
+        '200':
+          description: Current weather and forecast

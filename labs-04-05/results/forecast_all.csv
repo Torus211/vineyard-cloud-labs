@@ -1,0 +1,501 @@
+created_at,forecast_yield,model_version,region_code,sum_precip,variety,year
+2026-11-03 13:37:31.498,8.015165995299697,vineyard_yield_catboost:v1,anapa,222.5,Cabernet Sauvignon,2015
+2026-11-03 13:37:31.507,8.049655862614879,vineyard_yield_catboost:v2,anapa,222.5,Cabernet Sauvignon,2015
+2026-11-03 13:37:31.498,8.535575181190902,vineyard_yield_catboost:v1,anapa,222.5,Chardonnay,2015
+2026-11-03 13:37:31.507,8.549025260627866,vineyard_yield_catboost:v2,anapa,222.5,Chardonnay,2015
+2026-11-03 13:37:31.498,8.998234896348634,vineyard_yield_catboost:v1,anapa,222.5,Merlot,2015
+2026-11-03 13:37:31.507,9.00801755543449,vineyard_yield_catboost:v2,anapa,222.5,Merlot,2015
+2026-11-03 13:37:31.498,6.405507769298039,vineyard_yield_catboost:v1,anapa,222.5,Pinot Noir,2015
+2026-11-03 13:37:31.507,6.452260272872561,vineyard_yield_catboost:v2,anapa,222.5,Pinot Noir,2015
+2026-11-03 13:37:31.498,7.580936700873578,vineyard_yield_catboost:v1,anapa,222.5,Riesling,2015
+2026-11-03 13:37:31.507,7.517460633952243,vineyard_yield_catboost:v2,anapa,222.5,Riesling,2015
+2026-11-03 13:37:31.498,8.245326184300339,vineyard_yield_catboost:v1,derbent,111.9,Cabernet Sauvignon,2015
+2026-11-03 13:37:31.507,8.213330379372817,vineyard_yield_catboost:v2,derbent,111.9,Cabernet Sauvignon,2015
+2026-11-03 13:37:31.498,8.811360718166018,vineyard_yield_catboost:v1,derbent,111.9,Chardonnay,2015
+2026-11-03 13:37:31.507,8.661071226477224,vineyard_yield_catboost:v2,derbent,111.9,Chardonnay,2015
+2026-11-03 13:37:31.498,9.139368962118,vineyard_yield_catboost:v1,derbent,111.9,Merlot,2015
+2026-11-03 13:37:31.507,9.10678164691186,vineyard_yield_catboost:v2,derbent,111.9,Merlot,2015
+2026-11-03 13:37:31.498,6.406339525050457,vineyard_yield_catboost:v1,derbent,111.9,Pinot Noir,2015
+2026-11-03 13:37:31.507,6.608911308445132,vineyard_yield_catboost:v2,derbent,111.9,Pinot Noir,2015
+2026-11-03 13:37:31.498,7.652490480569872,vineyard_yield_catboost:v1,derbent,111.9,Riesling,2015
+2026-11-03 13:37:31.507,7.67288708373235,vineyard_yield_catboost:v2,derbent,111.9,Riesling,2015
+2026-11-03 13:37:31.498,7.962976262143714,vineyard_yield_catboost:v1,rostov,213.70000000000005,Cabernet Sauvignon,2015
+2026-11-03 13:37:31.507,7.894045911268837,vineyard_yield_catboost:v2,rostov,213.70000000000005,Cabernet Sauvignon,2015
+2026-11-03 13:37:31.498,8.377773158596739,vineyard_yield_catboost:v1,rostov,213.70000000000005,Chardonnay,2015
+2026-11-03 13:37:31.507,8.366697411803125,vineyard_yield_catboost:v2,rostov,213.70000000000005,Chardonnay,2015
+2026-11-03 13:37:31.498,8.873502128253879,vineyard_yield_catboost:v1,rostov,213.70000000000005,Merlot,2015
+2026-11-03 13:37:31.507,8.8460310991889,vineyard_yield_catboost:v2,rostov,213.70000000000005,Merlot,2015
+2026-11-03 13:37:31.498,6.381129472714713,vineyard_yield_catboost:v1,rostov,213.70000000000005,Pinot Noir,2015
+2026-11-03 13:37:31.507,6.3361283480987245,vineyard_yield_catboost:v2,rostov,213.70000000000005,Pinot Noir,2015
+2026-11-03 13:37:31.498,7.379688463693215,vineyard_yield_catboost:v1,rostov,213.70000000000005,Riesling,2015
+2026-11-03 13:37:31.507,7.3425083056501,vineyard_yield_catboost:v2,rostov,213.70000000000005,Riesling,2015
+2026-11-03 13:37:31.498,7.165193042737342,vineyard_yield_catboost:v1,simferopol,295.29999999999995,Cabernet Sauvignon,2015
+2026-11-03 13:37:31.507,7.242646272862463,vineyard_yield_catboost:v2,simferopol,295.29999999999995,Cabernet Sauvignon,2015
+2026-11-03 13:37:31.498,7.636723132063482,vineyard_yield_catboost:v1,simferopol,295.29999999999995,Chardonnay,2015
+2026-11-03 13:37:31.507,7.7186741164988355,vineyard_yield_catboost:v2,simferopol,295.29999999999995,Chardonnay,2015
+2026-11-03 13:37:31.498,8.273155928925565,vineyard_yield_catboost:v1,simferopol,295.29999999999995,Merlot,2015
+2026-11-03 13:37:31.507,8.319273999645981,vineyard_yield_catboost:v2,simferopol,295.29999999999995,Merlot,2015
+2026-11-03 13:37:31.498,6.097306651376648,vineyard_yield_catboost:v1,simferopol,295.29999999999995,Pinot Noir,2015
+2026-11-03 13:37:31.507,6.121381662277708,vineyard_yield_catboost:v2,simferopol,295.29999999999995,Pinot Noir,2015
+2026-11-03 13:37:31.498,7.020044792396241,vineyard_yield_catboost:v1,simferopol,295.29999999999995,Riesling,2015
+2026-11-03 13:37:31.507,6.86109831942059,vineyard_yield_catboost:v2,simferopol,295.29999999999995,Riesling,2015
+2026-11-03 13:37:31.498,8.642358388340371,vineyard_yield_catboost:v1,stavropol,360.0,Cabernet Sauvignon,2015
+2026-11-03 13:37:31.507,8.926657971147563,vineyard_yield_catboost:v2,stavropol,360.0,Cabernet Sauvignon,2015
+2026-11-03 13:37:31.498,10.560387287202571,vineyard_yield_catboost:v1,stavropol,360.0,Chardonnay,2015
+2026-11-03 13:37:31.507,10.37926387546311,vineyard_yield_catboost:v2,stavropol,360.0,Chardonnay,2015
+2026-11-03 13:37:31.498,10.904988043107434,vineyard_yield_catboost:v1,stavropol,360.0,Merlot,2015
+2026-11-03 13:37:31.507,10.913506952205722,vineyard_yield_catboost:v2,stavropol,360.0,Merlot,2015
+2026-11-03 13:37:31.498,8.117768387780869,vineyard_yield_catboost:v1,stavropol,360.0,Pinot Noir,2015
+2026-11-03 13:37:31.507,7.881843364518553,vineyard_yield_catboost:v2,stavropol,360.0,Pinot Noir,2015
+2026-11-03 13:37:31.498,9.098812214833297,vineyard_yield_catboost:v1,stavropol,360.0,Riesling,2015
+2026-11-03 13:37:31.507,8.96761649124172,vineyard_yield_catboost:v2,stavropol,360.0,Riesling,2015
+2026-11-03 13:37:31.498,8.040514999790814,vineyard_yield_catboost:v1,anapa,285.4,Cabernet Sauvignon,2016
+2026-11-03 13:37:31.507,8.155026412927615,vineyard_yield_catboost:v2,anapa,285.4,Cabernet Sauvignon,2016
+2026-11-03 13:37:31.498,8.5475625729193,vineyard_yield_catboost:v1,anapa,285.4,Chardonnay,2016
+2026-11-03 13:37:31.507,8.646058383256412,vineyard_yield_catboost:v2,anapa,285.4,Chardonnay,2016
+2026-11-03 13:37:31.498,9.095086991916336,vineyard_yield_catboost:v1,anapa,285.4,Merlot,2016
+2026-11-03 13:37:31.507,9.130894427897752,vineyard_yield_catboost:v2,anapa,285.4,Merlot,2016
+2026-11-03 13:37:31.498,6.570749193960621,vineyard_yield_catboost:v1,anapa,285.4,Pinot Noir,2016
+2026-11-03 13:37:31.507,6.59029283139308,vineyard_yield_catboost:v2,anapa,285.4,Pinot Noir,2016
+2026-11-03 13:37:31.498,7.70239194839219,vineyard_yield_catboost:v1,anapa,285.4,Riesling,2016
+2026-11-03 13:37:31.507,7.627831881556163,vineyard_yield_catboost:v2,anapa,285.4,Riesling,2016
+2026-11-03 13:37:31.498,8.09793479876064,vineyard_yield_catboost:v1,derbent,219.2,Cabernet Sauvignon,2016
+2026-11-03 13:37:31.507,8.147201535682084,vineyard_yield_catboost:v2,derbent,219.2,Cabernet Sauvignon,2016
+2026-11-03 13:37:31.498,8.805804569944735,vineyard_yield_catboost:v1,derbent,219.2,Chardonnay,2016
+2026-11-03 13:37:31.507,8.648897376686495,vineyard_yield_catboost:v2,derbent,219.2,Chardonnay,2016
+2026-11-03 13:37:31.498,9.157439912822891,vineyard_yield_catboost:v1,derbent,219.2,Merlot,2016
+2026-11-03 13:37:31.507,9.079505350486905,vineyard_yield_catboost:v2,derbent,219.2,Merlot,2016
+2026-11-03 13:37:31.498,6.649625646552984,vineyard_yield_catboost:v1,derbent,219.2,Pinot Noir,2016
+2026-11-03 13:37:31.507,6.83483993892164,vineyard_yield_catboost:v2,derbent,219.2,Pinot Noir,2016
+2026-11-03 13:37:31.498,7.6833086818023695,vineyard_yield_catboost:v1,derbent,219.2,Riesling,2016
+2026-11-03 13:37:31.507,7.63064798990672,vineyard_yield_catboost:v2,derbent,219.2,Riesling,2016
+2026-11-03 13:37:31.498,7.897126281351836,vineyard_yield_catboost:v1,rostov,276.2,Cabernet Sauvignon,2016
+2026-11-03 13:37:31.507,7.886236964775417,vineyard_yield_catboost:v2,rostov,276.2,Cabernet Sauvignon,2016
+2026-11-03 13:37:31.498,8.422276948650826,vineyard_yield_catboost:v1,rostov,276.2,Chardonnay,2016
+2026-11-03 13:37:31.507,8.391347186762225,vineyard_yield_catboost:v2,rostov,276.2,Chardonnay,2016
+2026-11-03 13:37:31.498,8.96214886898656,vineyard_yield_catboost:v1,rostov,276.2,Merlot,2016
+2026-11-03 13:37:31.507,8.954157557935526,vineyard_yield_catboost:v2,rostov,276.2,Merlot,2016
+2026-11-03 13:37:31.498,6.332645334733478,vineyard_yield_catboost:v1,rostov,276.2,Pinot Noir,2016
+2026-11-03 13:37:31.507,6.316282884760447,vineyard_yield_catboost:v2,rostov,276.2,Pinot Noir,2016
+2026-11-03 13:37:31.498,7.362839696581101,vineyard_yield_catboost:v1,rostov,276.2,Riesling,2016
+2026-11-03 13:37:31.507,7.318510781735911,vineyard_yield_catboost:v2,rostov,276.2,Riesling,2016
+2026-11-03 13:37:31.498,7.252531586918758,vineyard_yield_catboost:v1,simferopol,268.6,Cabernet Sauvignon,2016
+2026-11-03 13:37:31.507,7.398240242136612,vineyard_yield_catboost:v2,simferopol,268.6,Cabernet Sauvignon,2016
+2026-11-03 13:37:31.498,7.746840270405592,vineyard_yield_catboost:v1,simferopol,268.6,Chardonnay,2016
+2026-11-03 13:37:31.507,7.836666237689314,vineyard_yield_catboost:v2,simferopol,268.6,Chardonnay,2016
+2026-11-03 13:37:31.498,8.460858761842907,vineyard_yield_catboost:v1,simferopol,268.6,Merlot,2016
+2026-11-03 13:37:31.507,8.445339151091057,vineyard_yield_catboost:v2,simferopol,268.6,Merlot,2016
+2026-11-03 13:37:31.498,6.065613546574362,vineyard_yield_catboost:v1,simferopol,268.6,Pinot Noir,2016
+2026-11-03 13:37:31.507,6.158153087194908,vineyard_yield_catboost:v2,simferopol,268.6,Pinot Noir,2016
+2026-11-03 13:37:31.498,7.05038357183113,vineyard_yield_catboost:v1,simferopol,268.6,Riesling,2016
+2026-11-03 13:37:31.507,6.889727625825614,vineyard_yield_catboost:v2,simferopol,268.6,Riesling,2016
+2026-11-03 13:37:31.498,9.575140762543056,vineyard_yield_catboost:v1,stavropol,506.7,Cabernet Sauvignon,2016
+2026-11-03 13:37:31.507,9.629298480864154,vineyard_yield_catboost:v2,stavropol,506.7,Cabernet Sauvignon,2016
+2026-11-03 13:37:31.498,11.558019664052198,vineyard_yield_catboost:v1,stavropol,506.7,Chardonnay,2016
+2026-11-03 13:37:31.507,11.39040593592869,vineyard_yield_catboost:v2,stavropol,506.7,Chardonnay,2016
+2026-11-03 13:37:31.498,12.11927150444288,vineyard_yield_catboost:v1,stavropol,506.7,Merlot,2016
+2026-11-03 13:37:31.507,11.984352973335616,vineyard_yield_catboost:v2,stavropol,506.7,Merlot,2016
+2026-11-03 13:37:31.498,8.578854923819609,vineyard_yield_catboost:v1,stavropol,506.7,Pinot Noir,2016
+2026-11-03 13:37:31.507,8.543114926307362,vineyard_yield_catboost:v2,stavropol,506.7,Pinot Noir,2016
+2026-11-03 13:37:31.498,9.942146354260508,vineyard_yield_catboost:v1,stavropol,506.7,Riesling,2016
+2026-11-03 13:37:31.507,9.757973253543009,vineyard_yield_catboost:v2,stavropol,506.7,Riesling,2016
+2026-11-03 13:37:31.498,8.000482650757107,vineyard_yield_catboost:v1,anapa,196.7,Cabernet Sauvignon,2017
+2026-11-03 13:37:31.507,7.914348616854227,vineyard_yield_catboost:v2,anapa,196.7,Cabernet Sauvignon,2017
+2026-11-03 13:37:31.498,8.261996721983023,vineyard_yield_catboost:v1,anapa,196.7,Chardonnay,2017
+2026-11-03 13:37:31.507,8.313572560263413,vineyard_yield_catboost:v2,anapa,196.7,Chardonnay,2017
+2026-11-03 13:37:31.498,8.763524256935257,vineyard_yield_catboost:v1,anapa,196.7,Merlot,2017
+2026-11-03 13:37:31.507,8.830739498201801,vineyard_yield_catboost:v2,anapa,196.7,Merlot,2017
+2026-11-03 13:37:31.498,6.158928213270783,vineyard_yield_catboost:v1,anapa,196.7,Pinot Noir,2017
+2026-11-03 13:37:31.507,6.241535905764282,vineyard_yield_catboost:v2,anapa,196.7,Pinot Noir,2017
+2026-11-03 13:37:31.498,7.436917501759741,vineyard_yield_catboost:v1,anapa,196.7,Riesling,2017
+2026-11-03 13:37:31.507,7.313077894246846,vineyard_yield_catboost:v2,anapa,196.7,Riesling,2017
+2026-11-03 13:37:31.498,8.214856071570237,vineyard_yield_catboost:v1,derbent,163.29999999999998,Cabernet Sauvignon,2017
+2026-11-03 13:37:31.507,8.227046230010629,vineyard_yield_catboost:v2,derbent,163.29999999999998,Cabernet Sauvignon,2017
+2026-11-03 13:37:31.498,8.761731226908207,vineyard_yield_catboost:v1,derbent,163.29999999999998,Chardonnay,2017
+2026-11-03 13:37:31.507,8.701888464292265,vineyard_yield_catboost:v2,derbent,163.29999999999998,Chardonnay,2017
+2026-11-03 13:37:31.498,9.220877250538503,vineyard_yield_catboost:v1,derbent,163.29999999999998,Merlot,2017
+2026-11-03 13:37:31.507,9.14703209415875,vineyard_yield_catboost:v2,derbent,163.29999999999998,Merlot,2017
+2026-11-03 13:37:31.498,6.590569421887329,vineyard_yield_catboost:v1,derbent,163.29999999999998,Pinot Noir,2017
+2026-11-03 13:37:31.507,6.58525668177513,vineyard_yield_catboost:v2,derbent,163.29999999999998,Pinot Noir,2017
+2026-11-03 13:37:31.498,7.693067198487352,vineyard_yield_catboost:v1,derbent,163.29999999999998,Riesling,2017
+2026-11-03 13:37:31.507,7.662996059396239,vineyard_yield_catboost:v2,derbent,163.29999999999998,Riesling,2017
+2026-11-03 13:37:31.498,7.63505379247364,vineyard_yield_catboost:v1,rostov,267.40000000000003,Cabernet Sauvignon,2017
+2026-11-03 13:37:31.507,7.6388298731407644,vineyard_yield_catboost:v2,rostov,267.40000000000003,Cabernet Sauvignon,2017
+2026-11-03 13:37:31.498,8.080483796906593,vineyard_yield_catboost:v1,rostov,267.40000000000003,Chardonnay,2017
+2026-11-03 13:37:31.507,8.138077330531516,vineyard_yield_catboost:v2,rostov,267.40000000000003,Chardonnay,2017
+2026-11-03 13:37:31.498,8.699534695716324,vineyard_yield_catboost:v1,rostov,267.40000000000003,Merlot,2017
+2026-11-03 13:37:31.507,8.68659313620697,vineyard_yield_catboost:v2,rostov,267.40000000000003,Merlot,2017
+2026-11-03 13:37:31.498,6.231044259121313,vineyard_yield_catboost:v1,rostov,267.40000000000003,Pinot Noir,2017
+2026-11-03 13:37:31.507,6.227820737732957,vineyard_yield_catboost:v2,rostov,267.40000000000003,Pinot Noir,2017
+2026-11-03 13:37:31.498,7.148547159415347,vineyard_yield_catboost:v1,rostov,267.40000000000003,Riesling,2017
+2026-11-03 13:37:31.507,7.134944723782118,vineyard_yield_catboost:v2,rostov,267.40000000000003,Riesling,2017
+2026-11-03 13:37:31.498,8.958255660847973,vineyard_yield_catboost:v1,simferopol,300.4,Cabernet Sauvignon,2017
+2026-11-03 13:37:31.507,9.125913895153872,vineyard_yield_catboost:v2,simferopol,300.4,Cabernet Sauvignon,2017
+2026-11-03 13:37:31.498,9.870328608439154,vineyard_yield_catboost:v1,simferopol,300.4,Chardonnay,2017
+2026-11-03 13:37:31.507,9.871318026021378,vineyard_yield_catboost:v2,simferopol,300.4,Chardonnay,2017
+2026-11-03 13:37:31.498,10.65430897081036,vineyard_yield_catboost:v1,simferopol,300.4,Merlot,2017
+2026-11-03 13:37:31.507,10.564433742786951,vineyard_yield_catboost:v2,simferopol,300.4,Merlot,2017
+2026-11-03 13:37:31.498,7.853413821844267,vineyard_yield_catboost:v1,simferopol,300.4,Pinot Noir,2017
+2026-11-03 13:37:31.507,7.896737565709708,vineyard_yield_catboost:v2,simferopol,300.4,Pinot Noir,2017
+2026-11-03 13:37:31.498,9.090390559314878,vineyard_yield_catboost:v1,simferopol,300.4,Riesling,2017
+2026-11-03 13:37:31.507,8.9357014343293,vineyard_yield_catboost:v2,simferopol,300.4,Riesling,2017
+2026-11-03 13:37:31.498,8.614197470872677,vineyard_yield_catboost:v1,stavropol,430.7,Cabernet Sauvignon,2017
+2026-11-03 13:37:31.507,8.933613928856516,vineyard_yield_catboost:v2,stavropol,430.7,Cabernet Sauvignon,2017
+2026-11-03 13:37:31.498,11.241403428713792,vineyard_yield_catboost:v1,stavropol,430.7,Chardonnay,2017
+2026-11-03 13:37:31.507,10.843836671667557,vineyard_yield_catboost:v2,stavropol,430.7,Chardonnay,2017
+2026-11-03 13:37:31.498,11.374815315144472,vineyard_yield_catboost:v1,stavropol,430.7,Merlot,2017
+2026-11-03 13:37:31.507,11.325369410781196,vineyard_yield_catboost:v2,stavropol,430.7,Merlot,2017
+2026-11-03 13:37:31.498,8.233840229915598,vineyard_yield_catboost:v1,stavropol,430.7,Pinot Noir,2017
+2026-11-03 13:37:31.507,8.047557669015843,vineyard_yield_catboost:v2,stavropol,430.7,Pinot Noir,2017
+2026-11-03 13:37:31.498,9.337855210219862,vineyard_yield_catboost:v1,stavropol,430.7,Riesling,2017
+2026-11-03 13:37:31.507,9.143384439461776,vineyard_yield_catboost:v2,stavropol,430.7,Riesling,2017
+2026-11-03 13:37:31.498,8.218712421589778,vineyard_yield_catboost:v1,anapa,277.1,Cabernet Sauvignon,2018
+2026-11-03 13:37:31.507,8.243425788462348,vineyard_yield_catboost:v2,anapa,277.1,Cabernet Sauvignon,2018
+2026-11-03 13:37:31.498,8.676203089980524,vineyard_yield_catboost:v1,anapa,277.1,Chardonnay,2018
+2026-11-03 13:37:31.507,8.695257597634498,vineyard_yield_catboost:v2,anapa,277.1,Chardonnay,2018
+2026-11-03 13:37:31.498,9.128213445392566,vineyard_yield_catboost:v1,anapa,277.1,Merlot,2018
+2026-11-03 13:37:31.507,9.163328499006136,vineyard_yield_catboost:v2,anapa,277.1,Merlot,2018
+2026-11-03 13:37:31.498,6.566469191758025,vineyard_yield_catboost:v1,anapa,277.1,Pinot Noir,2018
+2026-11-03 13:37:31.507,6.657487156393687,vineyard_yield_catboost:v2,anapa,277.1,Pinot Noir,2018
+2026-11-03 13:37:31.498,7.80826456437573,vineyard_yield_catboost:v1,anapa,277.1,Riesling,2018
+2026-11-03 13:37:31.507,7.699073109617049,vineyard_yield_catboost:v2,anapa,277.1,Riesling,2018
+2026-11-03 13:37:31.498,8.389201493576243,vineyard_yield_catboost:v1,derbent,122.1,Cabernet Sauvignon,2018
+2026-11-03 13:37:31.507,8.234158315427047,vineyard_yield_catboost:v2,derbent,122.1,Cabernet Sauvignon,2018
+2026-11-03 13:37:31.498,8.714213366445911,vineyard_yield_catboost:v1,derbent,122.1,Chardonnay,2018
+2026-11-03 13:37:31.507,8.698946006952234,vineyard_yield_catboost:v2,derbent,122.1,Chardonnay,2018
+2026-11-03 13:37:31.498,9.124409392600755,vineyard_yield_catboost:v1,derbent,122.1,Merlot,2018
+2026-11-03 13:37:31.507,9.142088655317934,vineyard_yield_catboost:v2,derbent,122.1,Merlot,2018
+2026-11-03 13:37:31.498,6.773454078641914,vineyard_yield_catboost:v1,derbent,122.1,Pinot Noir,2018
+2026-11-03 13:37:31.507,6.726979311850886,vineyard_yield_catboost:v2,derbent,122.1,Pinot Noir,2018
+2026-11-03 13:37:31.498,7.698421702431793,vineyard_yield_catboost:v1,derbent,122.1,Riesling,2018
+2026-11-03 13:37:31.507,7.6839927473124385,vineyard_yield_catboost:v2,derbent,122.1,Riesling,2018
+2026-11-03 13:37:31.498,8.20602618408694,vineyard_yield_catboost:v1,rostov,186.4,Cabernet Sauvignon,2018
+2026-11-03 13:37:31.507,8.002852513962038,vineyard_yield_catboost:v2,rostov,186.4,Cabernet Sauvignon,2018
+2026-11-03 13:37:31.498,8.513432974979125,vineyard_yield_catboost:v1,rostov,186.4,Chardonnay,2018
+2026-11-03 13:37:31.507,8.44632738647023,vineyard_yield_catboost:v2,rostov,186.4,Chardonnay,2018
+2026-11-03 13:37:31.498,9.005170922794006,vineyard_yield_catboost:v1,rostov,186.4,Merlot,2018
+2026-11-03 13:37:31.507,8.93623131549424,vineyard_yield_catboost:v2,rostov,186.4,Merlot,2018
+2026-11-03 13:37:31.498,6.305165409270403,vineyard_yield_catboost:v1,rostov,186.4,Pinot Noir,2018
+2026-11-03 13:37:31.507,6.322190411180503,vineyard_yield_catboost:v2,rostov,186.4,Pinot Noir,2018
+2026-11-03 13:37:31.498,7.413709291388058,vineyard_yield_catboost:v1,rostov,186.4,Riesling,2018
+2026-11-03 13:37:31.507,7.374289886988863,vineyard_yield_catboost:v2,rostov,186.4,Riesling,2018
+2026-11-03 13:37:31.498,7.647989193426957,vineyard_yield_catboost:v1,simferopol,246.5,Cabernet Sauvignon,2018
+2026-11-03 13:37:31.507,7.683337016838875,vineyard_yield_catboost:v2,simferopol,246.5,Cabernet Sauvignon,2018
+2026-11-03 13:37:31.498,8.128415972325325,vineyard_yield_catboost:v1,simferopol,246.5,Chardonnay,2018
+2026-11-03 13:37:31.507,8.145935725835615,vineyard_yield_catboost:v2,simferopol,246.5,Chardonnay,2018
+2026-11-03 13:37:31.498,8.82410086933176,vineyard_yield_catboost:v1,simferopol,246.5,Merlot,2018
+2026-11-03 13:37:31.507,8.708633371529478,vineyard_yield_catboost:v2,simferopol,246.5,Merlot,2018
+2026-11-03 13:37:31.498,6.046503160166399,vineyard_yield_catboost:v1,simferopol,246.5,Pinot Noir,2018
+2026-11-03 13:37:31.507,6.185485314226228,vineyard_yield_catboost:v2,simferopol,246.5,Pinot Noir,2018
+2026-11-03 13:37:31.498,7.309621742708535,vineyard_yield_catboost:v1,simferopol,246.5,Riesling,2018
+2026-11-03 13:37:31.507,7.165897789407118,vineyard_yield_catboost:v2,simferopol,246.5,Riesling,2018
+2026-11-03 13:37:31.498,7.466326078402147,vineyard_yield_catboost:v1,stavropol,234.9,Cabernet Sauvignon,2018
+2026-11-03 13:37:31.507,7.473109353825933,vineyard_yield_catboost:v2,stavropol,234.9,Cabernet Sauvignon,2018
+2026-11-03 13:37:31.498,7.903198636750425,vineyard_yield_catboost:v1,stavropol,234.9,Chardonnay,2018
+2026-11-03 13:37:31.507,7.85842763146254,vineyard_yield_catboost:v2,stavropol,234.9,Chardonnay,2018
+2026-11-03 13:37:31.498,8.378081593687545,vineyard_yield_catboost:v1,stavropol,234.9,Merlot,2018
+2026-11-03 13:37:31.507,8.38421418775841,vineyard_yield_catboost:v2,stavropol,234.9,Merlot,2018
+2026-11-03 13:37:31.498,6.199780330954736,vineyard_yield_catboost:v1,stavropol,234.9,Pinot Noir,2018
+2026-11-03 13:37:31.507,6.089483649711706,vineyard_yield_catboost:v2,stavropol,234.9,Pinot Noir,2018
+2026-11-03 13:37:31.498,6.801315456073738,vineyard_yield_catboost:v1,stavropol,234.9,Riesling,2018
+2026-11-03 13:37:31.507,6.856492647746192,vineyard_yield_catboost:v2,stavropol,234.9,Riesling,2018
+2026-11-03 13:37:31.498,8.024681135272486,vineyard_yield_catboost:v1,anapa,217.6,Cabernet Sauvignon,2019
+2026-11-03 13:37:31.507,7.99554819432632,vineyard_yield_catboost:v2,anapa,217.6,Cabernet Sauvignon,2019
+2026-11-03 13:37:31.498,8.3049900012931,vineyard_yield_catboost:v1,anapa,217.6,Chardonnay,2019
+2026-11-03 13:37:31.507,8.399000782428939,vineyard_yield_catboost:v2,anapa,217.6,Chardonnay,2019
+2026-11-03 13:37:31.498,8.800106476937398,vineyard_yield_catboost:v1,anapa,217.6,Merlot,2019
+2026-11-03 13:37:31.507,8.911118240433266,vineyard_yield_catboost:v2,anapa,217.6,Merlot,2019
+2026-11-03 13:37:31.498,6.244218139313034,vineyard_yield_catboost:v1,anapa,217.6,Pinot Noir,2019
+2026-11-03 13:37:31.507,6.344972460883321,vineyard_yield_catboost:v2,anapa,217.6,Pinot Noir,2019
+2026-11-03 13:37:31.498,7.469831761922789,vineyard_yield_catboost:v1,anapa,217.6,Riesling,2019
+2026-11-03 13:37:31.507,7.401052994139309,vineyard_yield_catboost:v2,anapa,217.6,Riesling,2019
+2026-11-03 13:37:31.498,8.41292280655794,vineyard_yield_catboost:v1,derbent,169.2,Cabernet Sauvignon,2019
+2026-11-03 13:37:31.507,8.20853873210903,vineyard_yield_catboost:v2,derbent,169.2,Cabernet Sauvignon,2019
+2026-11-03 13:37:31.498,8.372846296306058,vineyard_yield_catboost:v1,derbent,169.2,Chardonnay,2019
+2026-11-03 13:37:31.507,8.557716133558863,vineyard_yield_catboost:v2,derbent,169.2,Chardonnay,2019
+2026-11-03 13:37:31.498,8.8232747588489,vineyard_yield_catboost:v1,derbent,169.2,Merlot,2019
+2026-11-03 13:37:31.507,9.018285198222452,vineyard_yield_catboost:v2,derbent,169.2,Merlot,2019
+2026-11-03 13:37:31.498,6.53578544966548,vineyard_yield_catboost:v1,derbent,169.2,Pinot Noir,2019
+2026-11-03 13:37:31.507,6.66409186755253,vineyard_yield_catboost:v2,derbent,169.2,Pinot Noir,2019
+2026-11-03 13:37:31.498,7.531990364641265,vineyard_yield_catboost:v1,derbent,169.2,Riesling,2019
+2026-11-03 13:37:31.507,7.612731935770092,vineyard_yield_catboost:v2,derbent,169.2,Riesling,2019
+2026-11-03 13:37:31.498,7.853840614877384,vineyard_yield_catboost:v1,rostov,265.2,Cabernet Sauvignon,2019
+2026-11-03 13:37:31.507,7.835841351177091,vineyard_yield_catboost:v2,rostov,265.2,Cabernet Sauvignon,2019
+2026-11-03 13:37:31.498,8.43991882567358,vineyard_yield_catboost:v1,rostov,265.2,Chardonnay,2019
+2026-11-03 13:37:31.507,8.360380772969327,vineyard_yield_catboost:v2,rostov,265.2,Chardonnay,2019
+2026-11-03 13:37:31.498,9.07242911925253,vineyard_yield_catboost:v1,rostov,265.2,Merlot,2019
+2026-11-03 13:37:31.507,8.911967258969787,vineyard_yield_catboost:v2,rostov,265.2,Merlot,2019
+2026-11-03 13:37:31.498,5.988032342994212,vineyard_yield_catboost:v1,rostov,265.2,Pinot Noir,2019
+2026-11-03 13:37:31.507,6.161628517149325,vineyard_yield_catboost:v2,rostov,265.2,Pinot Noir,2019
+2026-11-03 13:37:31.498,7.218284752125475,vineyard_yield_catboost:v1,rostov,265.2,Riesling,2019
+2026-11-03 13:37:31.507,7.260490420581793,vineyard_yield_catboost:v2,rostov,265.2,Riesling,2019
+2026-11-03 13:37:31.498,7.258773987291413,vineyard_yield_catboost:v1,simferopol,211.2,Cabernet Sauvignon,2019
+2026-11-03 13:37:31.507,7.34700522999269,vineyard_yield_catboost:v2,simferopol,211.2,Cabernet Sauvignon,2019
+2026-11-03 13:37:31.498,7.596535111755024,vineyard_yield_catboost:v1,simferopol,211.2,Chardonnay,2019
+2026-11-03 13:37:31.507,7.737530291604239,vineyard_yield_catboost:v2,simferopol,211.2,Chardonnay,2019
+2026-11-03 13:37:31.498,8.120214152338656,vineyard_yield_catboost:v1,simferopol,211.2,Merlot,2019
+2026-11-03 13:37:31.507,8.289189378437035,vineyard_yield_catboost:v2,simferopol,211.2,Merlot,2019
+2026-11-03 13:37:31.498,5.977202806831112,vineyard_yield_catboost:v1,simferopol,211.2,Pinot Noir,2019
+2026-11-03 13:37:31.507,6.020985888771524,vineyard_yield_catboost:v2,simferopol,211.2,Pinot Noir,2019
+2026-11-03 13:37:31.498,6.944612356993824,vineyard_yield_catboost:v1,simferopol,211.2,Riesling,2019
+2026-11-03 13:37:31.507,6.860252562567372,vineyard_yield_catboost:v2,simferopol,211.2,Riesling,2019
+2026-11-03 13:37:31.498,9.102746301857762,vineyard_yield_catboost:v1,stavropol,318.9,Cabernet Sauvignon,2019
+2026-11-03 13:37:31.507,9.161691956091676,vineyard_yield_catboost:v2,stavropol,318.9,Cabernet Sauvignon,2019
+2026-11-03 13:37:31.498,10.316682971178611,vineyard_yield_catboost:v1,stavropol,318.9,Chardonnay,2019
+2026-11-03 13:37:31.507,10.27337190998183,vineyard_yield_catboost:v2,stavropol,318.9,Chardonnay,2019
+2026-11-03 13:37:31.498,10.866892943691669,vineyard_yield_catboost:v1,stavropol,318.9,Merlot,2019
+2026-11-03 13:37:31.507,10.909694820856997,vineyard_yield_catboost:v2,stavropol,318.9,Merlot,2019
+2026-11-03 13:37:31.498,8.07848943484506,vineyard_yield_catboost:v1,stavropol,318.9,Pinot Noir,2019
+2026-11-03 13:37:31.507,7.911442968795736,vineyard_yield_catboost:v2,stavropol,318.9,Pinot Noir,2019
+2026-11-03 13:37:31.498,9.020162453643552,vineyard_yield_catboost:v1,stavropol,318.9,Riesling,2019
+2026-11-03 13:37:31.507,8.97717937055115,vineyard_yield_catboost:v2,stavropol,318.9,Riesling,2019
+2026-11-03 13:37:31.498,7.979698547279115,vineyard_yield_catboost:v1,anapa,216.1,Cabernet Sauvignon,2020
+2026-11-03 13:37:31.507,7.944018739619801,vineyard_yield_catboost:v2,anapa,216.1,Cabernet Sauvignon,2020
+2026-11-03 13:37:31.498,8.271928550380622,vineyard_yield_catboost:v1,anapa,216.1,Chardonnay,2020
+2026-11-03 13:37:31.507,8.354813409081377,vineyard_yield_catboost:v2,anapa,216.1,Chardonnay,2020
+2026-11-03 13:37:31.498,8.777109943504358,vineyard_yield_catboost:v1,anapa,216.1,Merlot,2020
+2026-11-03 13:37:31.507,8.86503841741135,vineyard_yield_catboost:v2,anapa,216.1,Merlot,2020
+2026-11-03 13:37:31.498,6.233577417387579,vineyard_yield_catboost:v1,anapa,216.1,Pinot Noir,2020
+2026-11-03 13:37:31.507,6.295354420774695,vineyard_yield_catboost:v2,anapa,216.1,Pinot Noir,2020
+2026-11-03 13:37:31.498,7.435007344973361,vineyard_yield_catboost:v1,anapa,216.1,Riesling,2020
+2026-11-03 13:37:31.507,7.3495235394327905,vineyard_yield_catboost:v2,anapa,216.1,Riesling,2020
+2026-11-03 13:37:31.498,8.241316574337851,vineyard_yield_catboost:v1,derbent,188.4,Cabernet Sauvignon,2020
+2026-11-03 13:37:31.507,8.068431672747634,vineyard_yield_catboost:v2,derbent,188.4,Cabernet Sauvignon,2020
+2026-11-03 13:37:31.498,8.411558322671953,vineyard_yield_catboost:v1,derbent,188.4,Chardonnay,2020
+2026-11-03 13:37:31.507,8.491738164791391,vineyard_yield_catboost:v2,derbent,188.4,Chardonnay,2020
+2026-11-03 13:37:31.498,8.913600694438799,vineyard_yield_catboost:v1,derbent,188.4,Merlot,2020
+2026-11-03 13:37:31.507,9.006495173621822,vineyard_yield_catboost:v2,derbent,188.4,Merlot,2020
+2026-11-03 13:37:31.498,6.425365084437053,vineyard_yield_catboost:v1,derbent,188.4,Pinot Noir,2020
+2026-11-03 13:37:31.507,6.430309119326956,vineyard_yield_catboost:v2,derbent,188.4,Pinot Noir,2020
+2026-11-03 13:37:31.498,7.401408117880527,vineyard_yield_catboost:v1,derbent,188.4,Riesling,2020
+2026-11-03 13:37:31.507,7.469352674440422,vineyard_yield_catboost:v2,derbent,188.4,Riesling,2020
+2026-11-03 13:37:31.498,7.792004794178194,vineyard_yield_catboost:v1,rostov,189.8,Cabernet Sauvignon,2020
+2026-11-03 13:37:31.507,7.737819046730023,vineyard_yield_catboost:v2,rostov,189.8,Cabernet Sauvignon,2020
+2026-11-03 13:37:31.498,8.228485751574798,vineyard_yield_catboost:v1,rostov,189.8,Chardonnay,2020
+2026-11-03 13:37:31.507,8.2225877349194,vineyard_yield_catboost:v2,rostov,189.8,Chardonnay,2020
+2026-11-03 13:37:31.498,8.784829146934625,vineyard_yield_catboost:v1,rostov,189.8,Merlot,2020
+2026-11-03 13:37:31.507,8.758299314169344,vineyard_yield_catboost:v2,rostov,189.8,Merlot,2020
+2026-11-03 13:37:31.498,5.900202872969997,vineyard_yield_catboost:v1,rostov,189.8,Pinot Noir,2020
+2026-11-03 13:37:31.507,6.082215035840129,vineyard_yield_catboost:v2,rostov,189.8,Pinot Noir,2020
+2026-11-03 13:37:31.498,7.077484181968192,vineyard_yield_catboost:v1,rostov,189.8,Riesling,2020
+2026-11-03 13:37:31.507,7.117308382622032,vineyard_yield_catboost:v2,rostov,189.8,Riesling,2020
+2026-11-03 13:37:31.498,7.405060534340195,vineyard_yield_catboost:v1,simferopol,273.1,Cabernet Sauvignon,2020
+2026-11-03 13:37:31.507,7.427614016467087,vineyard_yield_catboost:v2,simferopol,273.1,Cabernet Sauvignon,2020
+2026-11-03 13:37:31.498,7.783577307519295,vineyard_yield_catboost:v1,simferopol,273.1,Chardonnay,2020
+2026-11-03 13:37:31.507,7.8288419515280285,vineyard_yield_catboost:v2,simferopol,273.1,Chardonnay,2020
+2026-11-03 13:37:31.498,8.423131435505622,vineyard_yield_catboost:v1,simferopol,273.1,Merlot,2020
+2026-11-03 13:37:31.507,8.407932782926093,vineyard_yield_catboost:v2,simferopol,273.1,Merlot,2020
+2026-11-03 13:37:31.498,6.395467927817231,vineyard_yield_catboost:v1,simferopol,273.1,Pinot Noir,2020
+2026-11-03 13:37:31.507,6.214520606939427,vineyard_yield_catboost:v2,simferopol,273.1,Pinot Noir,2020
+2026-11-03 13:37:31.498,7.26889186684285,vineyard_yield_catboost:v1,simferopol,273.1,Riesling,2020
+2026-11-03 13:37:31.507,6.997382938830907,vineyard_yield_catboost:v2,simferopol,273.1,Riesling,2020
+2026-11-03 13:37:31.498,7.390212447080627,vineyard_yield_catboost:v1,stavropol,275.7,Cabernet Sauvignon,2020
+2026-11-03 13:37:31.507,7.447438469958206,vineyard_yield_catboost:v2,stavropol,275.7,Cabernet Sauvignon,2020
+2026-11-03 13:37:31.498,7.731824272860976,vineyard_yield_catboost:v1,stavropol,275.7,Chardonnay,2020
+2026-11-03 13:37:31.507,7.797762915480675,vineyard_yield_catboost:v2,stavropol,275.7,Chardonnay,2020
+2026-11-03 13:37:31.498,8.161512807027757,vineyard_yield_catboost:v1,stavropol,275.7,Merlot,2020
+2026-11-03 13:37:31.507,8.340402689969208,vineyard_yield_catboost:v2,stavropol,275.7,Merlot,2020
+2026-11-03 13:37:31.498,6.065528912912153,vineyard_yield_catboost:v1,stavropol,275.7,Pinot Noir,2020
+2026-11-03 13:37:31.507,6.082826102165134,vineyard_yield_catboost:v2,stavropol,275.7,Pinot Noir,2020
+2026-11-03 13:37:31.498,6.732224462120287,vineyard_yield_catboost:v1,stavropol,275.7,Riesling,2020
+2026-11-03 13:37:31.507,6.826682983083929,vineyard_yield_catboost:v2,stavropol,275.7,Riesling,2020
+2026-11-03 13:37:31.498,11.258622888796811,vineyard_yield_catboost:v1,anapa,563.4,Cabernet Sauvignon,2021
+2026-11-03 13:37:31.507,11.263387823538585,vineyard_yield_catboost:v2,anapa,563.4,Cabernet Sauvignon,2021
+2026-11-03 13:37:31.498,11.973484588425112,vineyard_yield_catboost:v1,anapa,563.4,Chardonnay,2021
+2026-11-03 13:37:31.507,12.174093705763722,vineyard_yield_catboost:v2,anapa,563.4,Chardonnay,2021
+2026-11-03 13:37:31.498,13.048334992728044,vineyard_yield_catboost:v1,anapa,563.4,Merlot,2021
+2026-11-03 13:37:31.507,13.056306160771603,vineyard_yield_catboost:v2,anapa,563.4,Merlot,2021
+2026-11-03 13:37:31.498,9.464113910913982,vineyard_yield_catboost:v1,anapa,563.4,Pinot Noir,2021
+2026-11-03 13:37:31.507,9.477530069122906,vineyard_yield_catboost:v2,anapa,563.4,Pinot Noir,2021
+2026-11-03 13:37:31.498,10.918321102997185,vineyard_yield_catboost:v1,anapa,563.4,Riesling,2021
+2026-11-03 13:37:31.507,10.8031236850695,vineyard_yield_catboost:v2,anapa,563.4,Riesling,2021
+2026-11-03 13:37:31.498,8.213144542161913,vineyard_yield_catboost:v1,derbent,180.8,Cabernet Sauvignon,2021
+2026-11-03 13:37:31.507,8.218796021310483,vineyard_yield_catboost:v2,derbent,180.8,Cabernet Sauvignon,2021
+2026-11-03 13:37:31.498,8.756012063373253,vineyard_yield_catboost:v1,derbent,180.8,Chardonnay,2021
+2026-11-03 13:37:31.507,8.68358371283567,vineyard_yield_catboost:v2,derbent,180.8,Chardonnay,2021
+2026-11-03 13:37:31.498,9.213953187889553,vineyard_yield_catboost:v1,derbent,180.8,Merlot,2021
+2026-11-03 13:37:31.507,9.13581185403384,vineyard_yield_catboost:v2,derbent,180.8,Merlot,2021
+2026-11-03 13:37:31.498,6.814233688004245,vineyard_yield_catboost:v1,derbent,180.8,Pinot Noir,2021
+2026-11-03 13:37:31.507,6.801058081543218,vineyard_yield_catboost:v2,derbent,180.8,Pinot Noir,2021
+2026-11-03 13:37:31.498,7.755323296808383,vineyard_yield_catboost:v1,derbent,180.8,Riesling,2021
+2026-11-03 13:37:31.507,7.67292718209327,vineyard_yield_catboost:v2,derbent,180.8,Riesling,2021
+2026-11-03 13:37:31.498,11.11661924975925,vineyard_yield_catboost:v1,rostov,466.6,Cabernet Sauvignon,2021
+2026-11-03 13:37:31.507,10.94206472139541,vineyard_yield_catboost:v2,rostov,466.6,Cabernet Sauvignon,2021
+2026-11-03 13:37:31.498,11.913118307719287,vineyard_yield_catboost:v1,rostov,466.6,Chardonnay,2021
+2026-11-03 13:37:31.507,11.982873259629477,vineyard_yield_catboost:v2,rostov,466.6,Chardonnay,2021
+2026-11-03 13:37:31.498,12.799791092556584,vineyard_yield_catboost:v1,rostov,466.6,Merlot,2021
+2026-11-03 13:37:31.507,12.658695243807449,vineyard_yield_catboost:v2,rostov,466.6,Merlot,2021
+2026-11-03 13:37:31.498,9.092281809572556,vineyard_yield_catboost:v1,rostov,466.6,Pinot Noir,2021
+2026-11-03 13:37:31.507,9.196132286504607,vineyard_yield_catboost:v2,rostov,466.6,Pinot Noir,2021
+2026-11-03 13:37:31.498,10.766287512302432,vineyard_yield_catboost:v1,rostov,466.6,Riesling,2021
+2026-11-03 13:37:31.507,10.561197334793029,vineyard_yield_catboost:v2,rostov,466.6,Riesling,2021
+2026-11-03 13:37:31.498,9.870659037327997,vineyard_yield_catboost:v1,simferopol,563.4,Cabernet Sauvignon,2021
+2026-11-03 13:37:31.507,10.065161079136033,vineyard_yield_catboost:v2,simferopol,563.4,Cabernet Sauvignon,2021
+2026-11-03 13:37:31.498,11.50428708516649,vineyard_yield_catboost:v1,simferopol,563.4,Chardonnay,2021
+2026-11-03 13:37:31.507,11.568983471851991,vineyard_yield_catboost:v2,simferopol,563.4,Chardonnay,2021
+2026-11-03 13:37:31.498,11.961792206335662,vineyard_yield_catboost:v1,simferopol,563.4,Merlot,2021
+2026-11-03 13:37:31.507,12.273719374151558,vineyard_yield_catboost:v2,simferopol,563.4,Merlot,2021
+2026-11-03 13:37:31.498,8.454954242833171,vineyard_yield_catboost:v1,simferopol,563.4,Pinot Noir,2021
+2026-11-03 13:37:31.507,8.664071457904976,vineyard_yield_catboost:v2,simferopol,563.4,Pinot Noir,2021
+2026-11-03 13:37:31.498,9.913207711801595,vineyard_yield_catboost:v1,simferopol,563.4,Riesling,2021
+2026-11-03 13:37:31.507,9.88709931654035,vineyard_yield_catboost:v2,simferopol,563.4,Riesling,2021
+2026-11-03 13:37:31.498,9.338608352212216,vineyard_yield_catboost:v1,stavropol,562.1,Cabernet Sauvignon,2021
+2026-11-03 13:37:31.507,9.617294334148712,vineyard_yield_catboost:v2,stavropol,562.1,Cabernet Sauvignon,2021
+2026-11-03 13:37:31.498,11.604885530277638,vineyard_yield_catboost:v1,stavropol,562.1,Chardonnay,2021
+2026-11-03 13:37:31.507,11.4337025308138,vineyard_yield_catboost:v2,stavropol,562.1,Chardonnay,2021
+2026-11-03 13:37:31.498,12.013924352187074,vineyard_yield_catboost:v1,stavropol,562.1,Merlot,2021
+2026-11-03 13:37:31.507,12.011061463211869,vineyard_yield_catboost:v2,stavropol,562.1,Merlot,2021
+2026-11-03 13:37:31.498,8.570259230011487,vineyard_yield_catboost:v1,stavropol,562.1,Pinot Noir,2021
+2026-11-03 13:37:31.507,8.531009330774776,vineyard_yield_catboost:v2,stavropol,562.1,Pinot Noir,2021
+2026-11-03 13:37:31.498,9.86404551553746,vineyard_yield_catboost:v1,stavropol,562.1,Riesling,2021
+2026-11-03 13:37:31.507,9.756360604704405,vineyard_yield_catboost:v2,stavropol,562.1,Riesling,2021
+2026-11-03 13:37:31.498,10.410974679497796,vineyard_yield_catboost:v1,anapa,359.4000000000001,Cabernet Sauvignon,2022
+2026-11-03 13:37:31.507,10.445688473705786,vineyard_yield_catboost:v2,anapa,359.4000000000001,Cabernet Sauvignon,2022
+2026-11-03 13:37:31.498,10.932417671326334,vineyard_yield_catboost:v1,anapa,359.4000000000001,Chardonnay,2022
+2026-11-03 13:37:31.507,11.03779391765533,vineyard_yield_catboost:v2,anapa,359.4000000000001,Chardonnay,2022
+2026-11-03 13:37:31.498,11.980742690212846,vineyard_yield_catboost:v1,anapa,359.4000000000001,Merlot,2022
+2026-11-03 13:37:31.507,11.845910040414172,vineyard_yield_catboost:v2,anapa,359.4000000000001,Merlot,2022
+2026-11-03 13:37:31.498,8.557880472289712,vineyard_yield_catboost:v1,anapa,359.4000000000001,Pinot Noir,2022
+2026-11-03 13:37:31.507,8.60307754058549,vineyard_yield_catboost:v2,anapa,359.4000000000001,Pinot Noir,2022
+2026-11-03 13:37:31.498,9.908032136240877,vineyard_yield_catboost:v1,anapa,359.4000000000001,Riesling,2022
+2026-11-03 13:37:31.507,9.85160059304377,vineyard_yield_catboost:v2,anapa,359.4000000000001,Riesling,2022
+2026-11-03 13:37:31.498,8.331572996355348,vineyard_yield_catboost:v1,derbent,167.5,Cabernet Sauvignon,2022
+2026-11-03 13:37:31.507,8.189187269476788,vineyard_yield_catboost:v2,derbent,167.5,Cabernet Sauvignon,2022
+2026-11-03 13:37:31.498,8.674176761819364,vineyard_yield_catboost:v1,derbent,167.5,Chardonnay,2022
+2026-11-03 13:37:31.507,8.662618956267757,vineyard_yield_catboost:v2,derbent,167.5,Chardonnay,2022
+2026-11-03 13:37:31.498,9.124842094697197,vineyard_yield_catboost:v1,derbent,167.5,Merlot,2022
+2026-11-03 13:37:31.507,9.105761604633456,vineyard_yield_catboost:v2,derbent,167.5,Merlot,2022
+2026-11-03 13:37:31.498,6.677477135065463,vineyard_yield_catboost:v1,derbent,167.5,Pinot Noir,2022
+2026-11-03 13:37:31.507,6.675114520508835,vineyard_yield_catboost:v2,derbent,167.5,Pinot Noir,2022
+2026-11-03 13:37:31.498,7.726001726616984,vineyard_yield_catboost:v1,derbent,167.5,Riesling,2022
+2026-11-03 13:37:31.507,7.655516201993818,vineyard_yield_catboost:v2,derbent,167.5,Riesling,2022
+2026-11-03 13:37:31.498,7.848280219605288,vineyard_yield_catboost:v1,rostov,266.5,Cabernet Sauvignon,2022
+2026-11-03 13:37:31.507,7.807259983536629,vineyard_yield_catboost:v2,rostov,266.5,Cabernet Sauvignon,2022
+2026-11-03 13:37:31.498,8.306042886286807,vineyard_yield_catboost:v1,rostov,266.5,Chardonnay,2022
+2026-11-03 13:37:31.507,8.315117714104876,vineyard_yield_catboost:v2,rostov,266.5,Chardonnay,2022
+2026-11-03 13:37:31.498,8.885898731687984,vineyard_yield_catboost:v1,rostov,266.5,Merlot,2022
+2026-11-03 13:37:31.507,8.84259733895299,vineyard_yield_catboost:v2,rostov,266.5,Merlot,2022
+2026-11-03 13:37:31.498,6.314776674803577,vineyard_yield_catboost:v1,rostov,266.5,Pinot Noir,2022
+2026-11-03 13:37:31.507,6.268891035263575,vineyard_yield_catboost:v2,rostov,266.5,Pinot Noir,2022
+2026-11-03 13:37:31.498,7.3240008014790545,vineyard_yield_catboost:v1,rostov,266.5,Riesling,2022
+2026-11-03 13:37:31.507,7.254884220521391,vineyard_yield_catboost:v2,rostov,266.5,Riesling,2022
+2026-11-03 13:37:31.498,9.086383521700457,vineyard_yield_catboost:v1,simferopol,372.3,Cabernet Sauvignon,2022
+2026-11-03 13:37:31.507,9.333900172767605,vineyard_yield_catboost:v2,simferopol,372.3,Cabernet Sauvignon,2022
+2026-11-03 13:37:31.498,10.55712442830922,vineyard_yield_catboost:v1,simferopol,372.3,Chardonnay,2022
+2026-11-03 13:37:31.507,10.491947310962145,vineyard_yield_catboost:v2,simferopol,372.3,Chardonnay,2022
+2026-11-03 13:37:31.498,11.24247305829399,vineyard_yield_catboost:v1,simferopol,372.3,Merlot,2022
+2026-11-03 13:37:31.507,11.175414954607565,vineyard_yield_catboost:v2,simferopol,372.3,Merlot,2022
+2026-11-03 13:37:31.498,7.717238351973747,vineyard_yield_catboost:v1,simferopol,372.3,Pinot Noir,2022
+2026-11-03 13:37:31.507,7.934536184500474,vineyard_yield_catboost:v2,simferopol,372.3,Pinot Noir,2022
+2026-11-03 13:37:31.498,9.20739849675456,vineyard_yield_catboost:v1,simferopol,372.3,Riesling,2022
+2026-11-03 13:37:31.507,9.122901648710604,vineyard_yield_catboost:v2,simferopol,372.3,Riesling,2022
+2026-11-03 13:37:31.498,9.658399241066594,vineyard_yield_catboost:v1,stavropol,518.4,Cabernet Sauvignon,2022
+2026-11-03 13:37:31.507,9.792775323186104,vineyard_yield_catboost:v2,stavropol,518.4,Cabernet Sauvignon,2022
+2026-11-03 13:37:31.498,11.451013995534309,vineyard_yield_catboost:v1,stavropol,518.4,Chardonnay,2022
+2026-11-03 13:37:31.507,11.284839333653196,vineyard_yield_catboost:v2,stavropol,518.4,Chardonnay,2022
+2026-11-03 13:37:31.498,11.877631174467618,vineyard_yield_catboost:v1,stavropol,518.4,Merlot,2022
+2026-11-03 13:37:31.507,11.914048175076196,vineyard_yield_catboost:v2,stavropol,518.4,Merlot,2022
+2026-11-03 13:37:31.498,8.601463807319034,vineyard_yield_catboost:v1,stavropol,518.4,Pinot Noir,2022
+2026-11-03 13:37:31.507,8.53768143290795,vineyard_yield_catboost:v2,stavropol,518.4,Pinot Noir,2022
+2026-11-03 13:37:31.498,9.854217347463145,vineyard_yield_catboost:v1,stavropol,518.4,Riesling,2022
+2026-11-03 13:37:31.507,9.72795590744408,vineyard_yield_catboost:v2,stavropol,518.4,Riesling,2022
+2026-11-03 13:37:31.498,10.485425368494417,vineyard_yield_catboost:v1,anapa,303.3,Cabernet Sauvignon,2023
+2026-11-03 13:37:31.507,10.361082842860307,vineyard_yield_catboost:v2,anapa,303.3,Cabernet Sauvignon,2023
+2026-11-03 13:37:31.498,10.946586678511457,vineyard_yield_catboost:v1,anapa,303.3,Chardonnay,2023
+2026-11-03 13:37:31.507,10.95033375122136,vineyard_yield_catboost:v2,anapa,303.3,Chardonnay,2023
+2026-11-03 13:37:31.498,11.76234043183843,vineyard_yield_catboost:v1,anapa,303.3,Merlot,2023
+2026-11-03 13:37:31.507,11.62036375969403,vineyard_yield_catboost:v2,anapa,303.3,Merlot,2023
+2026-11-03 13:37:31.498,8.338035831898736,vineyard_yield_catboost:v1,anapa,303.3,Pinot Noir,2023
+2026-11-03 13:37:31.507,8.435536022279072,vineyard_yield_catboost:v2,anapa,303.3,Pinot Noir,2023
+2026-11-03 13:37:31.498,9.904256115644293,vineyard_yield_catboost:v1,anapa,303.3,Riesling,2023
+2026-11-03 13:37:31.507,9.75683476315011,vineyard_yield_catboost:v2,anapa,303.3,Riesling,2023
+2026-11-03 13:37:31.498,8.270846805814534,vineyard_yield_catboost:v1,derbent,212.8,Cabernet Sauvignon,2023
+2026-11-03 13:37:31.507,8.201706817537614,vineyard_yield_catboost:v2,derbent,212.8,Cabernet Sauvignon,2023
+2026-11-03 13:37:31.498,8.78191065583022,vineyard_yield_catboost:v1,derbent,212.8,Chardonnay,2023
+2026-11-03 13:37:31.507,8.658098831289504,vineyard_yield_catboost:v2,derbent,212.8,Chardonnay,2023
+2026-11-03 13:37:31.498,9.239490545266907,vineyard_yield_catboost:v1,derbent,212.8,Merlot,2023
+2026-11-03 13:37:31.507,9.132880994148966,vineyard_yield_catboost:v2,derbent,212.8,Merlot,2023
+2026-11-03 13:37:31.498,6.297231544107733,vineyard_yield_catboost:v1,derbent,212.8,Pinot Noir,2023
+2026-11-03 13:37:31.507,6.509567982292401,vineyard_yield_catboost:v2,derbent,212.8,Pinot Noir,2023
+2026-11-03 13:37:31.498,7.586929099223624,vineyard_yield_catboost:v1,derbent,212.8,Riesling,2023
+2026-11-03 13:37:31.507,7.623200027049114,vineyard_yield_catboost:v2,derbent,212.8,Riesling,2023
+2026-11-03 13:37:31.498,10.384063343142971,vineyard_yield_catboost:v1,rostov,370.0,Cabernet Sauvignon,2023
+2026-11-03 13:37:31.507,10.381134714357124,vineyard_yield_catboost:v2,rostov,370.0,Cabernet Sauvignon,2023
+2026-11-03 13:37:31.498,11.091862018440878,vineyard_yield_catboost:v1,rostov,370.0,Chardonnay,2023
+2026-11-03 13:37:31.507,11.209348295142949,vineyard_yield_catboost:v2,rostov,370.0,Chardonnay,2023
+2026-11-03 13:37:31.498,12.127780866173437,vineyard_yield_catboost:v1,rostov,370.0,Merlot,2023
+2026-11-03 13:37:31.507,11.901983684152311,vineyard_yield_catboost:v2,rostov,370.0,Merlot,2023
+2026-11-03 13:37:31.498,8.519384741203663,vineyard_yield_catboost:v1,rostov,370.0,Pinot Noir,2023
+2026-11-03 13:37:31.507,8.486323238043193,vineyard_yield_catboost:v2,rostov,370.0,Pinot Noir,2023
+2026-11-03 13:37:31.498,9.89057108017932,vineyard_yield_catboost:v1,rostov,370.0,Riesling,2023
+2026-11-03 13:37:31.507,9.852195037239076,vineyard_yield_catboost:v2,rostov,370.0,Riesling,2023
+2026-11-03 13:37:31.498,9.774351760879648,vineyard_yield_catboost:v1,simferopol,383.1,Cabernet Sauvignon,2023
+2026-11-03 13:37:31.507,9.925169370596832,vineyard_yield_catboost:v2,simferopol,383.1,Cabernet Sauvignon,2023
+2026-11-03 13:37:31.498,10.626492063954974,vineyard_yield_catboost:v1,simferopol,383.1,Chardonnay,2023
+2026-11-03 13:37:31.507,10.775392680515532,vineyard_yield_catboost:v2,simferopol,383.1,Chardonnay,2023
+2026-11-03 13:37:31.498,11.633899872092632,vineyard_yield_catboost:v1,simferopol,383.1,Merlot,2023
+2026-11-03 13:37:31.507,11.492442604389996,vineyard_yield_catboost:v2,simferopol,383.1,Merlot,2023
+2026-11-03 13:37:31.498,8.267298006065536,vineyard_yield_catboost:v1,simferopol,383.1,Pinot Noir,2023
+2026-11-03 13:37:31.507,8.361446644846174,vineyard_yield_catboost:v2,simferopol,383.1,Pinot Noir,2023
+2026-11-03 13:37:31.498,9.66451157842542,vineyard_yield_catboost:v1,simferopol,383.1,Riesling,2023
+2026-11-03 13:37:31.507,9.562770835198078,vineyard_yield_catboost:v2,simferopol,383.1,Riesling,2023
+2026-11-03 13:37:31.498,9.508190831101672,vineyard_yield_catboost:v1,stavropol,456.2,Cabernet Sauvignon,2023
+2026-11-03 13:37:31.507,9.690492053631717,vineyard_yield_catboost:v2,stavropol,456.2,Cabernet Sauvignon,2023
+2026-11-03 13:37:31.498,11.238821848898482,vineyard_yield_catboost:v1,stavropol,456.2,Chardonnay,2023
+2026-11-03 13:37:31.507,11.128508727414534,vineyard_yield_catboost:v2,stavropol,456.2,Chardonnay,2023
+2026-11-03 13:37:31.498,11.697689693331762,vineyard_yield_catboost:v1,stavropol,456.2,Merlot,2023
+2026-11-03 13:37:31.507,11.753782797323389,vineyard_yield_catboost:v2,stavropol,456.2,Merlot,2023
+2026-11-03 13:37:31.498,8.47284597968189,vineyard_yield_catboost:v1,stavropol,456.2,Pinot Noir,2023
+2026-11-03 13:37:31.507,8.409986229050688,vineyard_yield_catboost:v2,stavropol,456.2,Pinot Noir,2023
+2026-11-03 13:37:31.498,9.675424082961795,vineyard_yield_catboost:v1,stavropol,456.2,Riesling,2023
+2026-11-03 13:37:31.507,9.59180396854796,vineyard_yield_catboost:v2,stavropol,456.2,Riesling,2023
+2026-11-03 13:37:31.498,8.317008997535462,vineyard_yield_catboost:v1,anapa,187.1,Cabernet Sauvignon,2024
+2026-11-03 13:37:31.507,8.25134548698494,vineyard_yield_catboost:v2,anapa,187.1,Cabernet Sauvignon,2024
+2026-11-03 13:37:31.498,8.848660478719498,vineyard_yield_catboost:v1,anapa,187.1,Chardonnay,2024
+2026-11-03 13:37:31.507,8.718117638508565,vineyard_yield_catboost:v2,anapa,187.1,Chardonnay,2024
+2026-11-03 13:37:31.498,9.223581743096108,vineyard_yield_catboost:v1,anapa,187.1,Merlot,2024
+2026-11-03 13:37:31.507,9.14831505321748,vineyard_yield_catboost:v2,anapa,187.1,Merlot,2024
+2026-11-03 13:37:31.498,6.5058611913237865,vineyard_yield_catboost:v1,anapa,187.1,Pinot Noir,2024
+2026-11-03 13:37:31.507,6.652252990741975,vineyard_yield_catboost:v2,anapa,187.1,Pinot Noir,2024
+2026-11-03 13:37:31.498,7.911671220164133,vineyard_yield_catboost:v1,anapa,187.1,Riesling,2024
+2026-11-03 13:37:31.507,7.7286667830504605,vineyard_yield_catboost:v2,anapa,187.1,Riesling,2024
+2026-11-03 13:37:31.498,8.220467001116996,vineyard_yield_catboost:v1,derbent,218.1,Cabernet Sauvignon,2024
+2026-11-03 13:37:31.507,8.201513147226095,vineyard_yield_catboost:v2,derbent,218.1,Cabernet Sauvignon,2024
+2026-11-03 13:37:31.498,8.962150274913096,vineyard_yield_catboost:v1,derbent,218.1,Chardonnay,2024
+2026-11-03 13:37:31.507,8.738016358891269,vineyard_yield_catboost:v2,derbent,218.1,Chardonnay,2024
+2026-11-03 13:37:31.498,9.195015984389691,vineyard_yield_catboost:v1,derbent,218.1,Merlot,2024
+2026-11-03 13:37:31.507,9.145950981172897,vineyard_yield_catboost:v2,derbent,218.1,Merlot,2024
+2026-11-03 13:37:31.498,6.756462997532111,vineyard_yield_catboost:v1,derbent,218.1,Pinot Noir,2024
+2026-11-03 13:37:31.507,6.832333731622814,vineyard_yield_catboost:v2,derbent,218.1,Pinot Noir,2024
+2026-11-03 13:37:31.498,7.778014097456736,vineyard_yield_catboost:v1,derbent,218.1,Riesling,2024
+2026-11-03 13:37:31.507,7.699731946599104,vineyard_yield_catboost:v2,derbent,218.1,Riesling,2024
+2026-11-03 13:37:31.498,8.015508464231738,vineyard_yield_catboost:v1,rostov,118.5,Cabernet Sauvignon,2024
+2026-11-03 13:37:31.507,8.101983323094792,vineyard_yield_catboost:v2,rostov,118.5,Cabernet Sauvignon,2024
+2026-11-03 13:37:31.498,8.716245206466496,vineyard_yield_catboost:v1,rostov,118.5,Chardonnay,2024
+2026-11-03 13:37:31.507,8.596102107315703,vineyard_yield_catboost:v2,rostov,118.5,Chardonnay,2024
+2026-11-03 13:37:31.498,9.074641712214452,vineyard_yield_catboost:v1,rostov,118.5,Merlot,2024
+2026-11-03 13:37:31.507,9.041910820762173,vineyard_yield_catboost:v2,rostov,118.5,Merlot,2024
+2026-11-03 13:37:31.498,6.557716360692549,vineyard_yield_catboost:v1,rostov,118.5,Pinot Noir,2024
+2026-11-03 13:37:31.507,6.474359601452276,vineyard_yield_catboost:v2,rostov,118.5,Pinot Noir,2024
+2026-11-03 13:37:31.498,7.688192569546518,vineyard_yield_catboost:v1,rostov,118.5,Riesling,2024
+2026-11-03 13:37:31.507,7.568540910794343,vineyard_yield_catboost:v2,rostov,118.5,Riesling,2024
+2026-11-03 13:37:31.498,7.769197905968842,vineyard_yield_catboost:v1,simferopol,172.1,Cabernet Sauvignon,2024
+2026-11-03 13:37:31.507,7.77065704022311,vineyard_yield_catboost:v2,simferopol,172.1,Cabernet Sauvignon,2024
+2026-11-03 13:37:31.498,8.183129187765966,vineyard_yield_catboost:v1,simferopol,172.1,Chardonnay,2024
+2026-11-03 13:37:31.507,8.215867323039653,vineyard_yield_catboost:v2,simferopol,172.1,Chardonnay,2024
+2026-11-03 13:37:31.498,8.731844842374265,vineyard_yield_catboost:v1,simferopol,172.1,Merlot,2024
+2026-11-03 13:37:31.507,8.77724579544664,vineyard_yield_catboost:v2,simferopol,172.1,Merlot,2024
+2026-11-03 13:37:31.498,6.077590357700676,vineyard_yield_catboost:v1,simferopol,172.1,Pinot Noir,2024
+2026-11-03 13:37:31.507,6.169062123102226,vineyard_yield_catboost:v2,simferopol,172.1,Pinot Noir,2024
+2026-11-03 13:37:31.498,7.304067746176544,vineyard_yield_catboost:v1,simferopol,172.1,Riesling,2024
+2026-11-03 13:37:31.507,7.187538809965605,vineyard_yield_catboost:v2,simferopol,172.1,Riesling,2024
+2026-11-03 13:37:31.498,7.620771262441704,vineyard_yield_catboost:v1,stavropol,261.8,Cabernet Sauvignon,2024
+2026-11-03 13:37:31.507,7.611857370830201,vineyard_yield_catboost:v2,stavropol,261.8,Cabernet Sauvignon,2024
+2026-11-03 13:37:31.498,8.003061692630935,vineyard_yield_catboost:v1,stavropol,261.8,Chardonnay,2024
+2026-11-03 13:37:31.507,8.041937740201533,vineyard_yield_catboost:v2,stavropol,261.8,Chardonnay,2024
+2026-11-03 13:37:31.498,8.510067704305085,vineyard_yield_catboost:v1,stavropol,261.8,Merlot,2024
+2026-11-03 13:37:31.507,8.581138924226238,vineyard_yield_catboost:v2,stavropol,261.8,Merlot,2024
+2026-11-03 13:37:31.498,6.164625788297734,vineyard_yield_catboost:v1,stavropol,261.8,Pinot Noir,2024
+2026-11-03 13:37:31.507,6.1417547164253055,vineyard_yield_catboost:v2,stavropol,261.8,Pinot Noir,2024
+2026-11-03 13:37:31.498,6.908007293365471,vineyard_yield_catboost:v1,stavropol,261.8,Riesling,2024
+2026-11-03 13:37:31.507,6.9859438099300295,vineyard_yield_catboost:v2,stavropol,261.8,Riesling,2024

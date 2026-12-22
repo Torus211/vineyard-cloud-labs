@@ -1,0 +1,32 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Телеметрия виноградника</title>
+<style>body{max-width:880px;margin:5vh auto;padding:0 4%;font:16px system-ui;color:#151515}header,section{display:flex;justify-content:space-between;gap:12px;align-items:center}article{flex:1;border-top:2px solid;padding:12px 0}b{display:block;font-size:clamp(19px,4vw,34px)}small{letter-spacing:1px}svg{width:100%}button{background:black;color:white;padding:10px 18px;border:0;cursor:pointer}p{line-height:1.6}footer{border-top:1px solid;padding-top:14px}input{width:100%}body{color:#142d47;background:#f3f7fb;margin:22px auto}small{font-weight:700;color:#12635d}button{background:#175ca0;border-radius:7px;font-weight:600}article{background:white;border:1px solid #d3deec;border-top:5px solid;padding:13px 18px;border-radius:8px}article:first-child{color:#145cc4}article:nth-child(2){color:#008074}article:last-child{color:#9241be}svg{background:white;border-radius:8px;fill:#355169}input{accent-color:#175ca0}footer{padding:12px 18px;background:#ffefe5;color:#943512;border:0;border-left:5px solid #e76324}footer p{margin:4px 0 0}h1{margin:12px 0}p{margin:12px 0}#alarms p{display:flex;gap:16px;flex-wrap:wrap}#alarms span{font-weight:600}table{border-collapse:collapse;background:white;width:100%;text-align:left;font-variant-numeric:tabular-nums}th,td{padding:11px;border-bottom:1px solid #dbe4ec}th{background:#193b60;color:white}tr.hot{background:#fff0df;color:#a33705}tr.bad{background:#ffe7ee;color:#ab1644}a{color:#175ca0} @media(max-width:600px){article{padding:6px}section{gap:4px}table{font-size:12px}th,td{padding:5px}}</style>
+<header><small>ВИНОГРАДНИК / 11</small><button id="play">Повторить</button></header><h1>Температура воздуха</h1><section id="cards"></section>
+<p>Средние за 5 секунд &nbsp; ━ A　┅ B　┈ C</p>
+<svg viewBox="0 0 760 248" id="plot"></svg><input aria-label="Окно наблюдения" type="range" id="pos" min="1" max="12" value="12">
+<p id="stats"></p><footer id="alarms"></footer>
+<script>
+let data=/*DATA*/null,timer
+const fmt=t=>new Date(t*1000).toISOString().slice(11,19)
+function draw(){
+let w=data.windows.slice(0,3*pos.value),end=w.at(-1).start+5,al=data.alerts.filter(a=>a.ts<end),bad=data.rejected.filter(a=>a.ts<end)
+cards.innerHTML=w.slice(-3).map(r=>'<article>Датчик '+r.sensor+'<b>'+r.last_c.toFixed(1)+' °C</b></article>').join('')
+let g='',Y=v=>220-(v-18)*14
+for(let v=18;v<=32;v+=2)g+='<path stroke="#ccc" d="M42 '+Y(v)+'h690"/><text x="8" y="'+(Y(v)+4)+'">'+v+'</text>'
+;['A','B','C'].forEach((s,i)=>{let color=['#145cc4','#008074','#9241be'][i],pts=w.filter(r=>r.sensor==s).map((r,j)=>[50+j*61,Y(r.mean_c)])
+g+='<polyline stroke="'+color+'" fill="none" stroke-width="2.5" stroke-dasharray="'+['none','10 5','2 4'][i]+'" points="'+pts.join(' ')+'"/>'+pts.map(([x,y])=>'<circle fill="'+color+'" cx="'+x+'" cy="'+y+'" r="3"/>').join('')})
+for(let i=0;i<12;i+=2)g+='<text x="'+(43+i*61)+'" y="244">'+(i*5)+' с</text>'
+plot.innerHTML=g
+stats.textContent=fmt(w[0].start)+' – '+fmt(end)+' UTC · принято '+(w.length*5)+' · исключено '+bad.length+' · перегревов '+al.length
+alarms.innerHTML='Показания выше 30 °C<p>'+al.map(a=>'<span>'+fmt(a.ts)+'　'+a.sensor+'　'+a.c+' °C</span>').join('')+'</p>'
+}
+pos.oninput=()=>{clearInterval(timer);draw()}
+play.onclick=()=>{clearInterval(timer);pos.value=1;draw();timer=setInterval(()=>{pos.stepUp();draw();if(+pos.value>=data.windows.length/3)clearInterval(timer)},700)}
+draw()
+if(location.hash!=='#events' && location.protocol.startsWith('http'))setInterval(async()=>{let d=await(await fetch('data.json',{cache:'no-store'})).json();if(d.raw!==data.raw||d.topic!==data.topic){data=d;pos.value=12;draw()}},1000)
+const details=location.hash==='#events'
+if(details){
+let events=[...data.alerts,...data.rejected].sort((a,b)=>a.ts-b.ts)
+document.body.innerHTML='<header><small>ВИНОГРАДНИК / 11</small><a href="./'+location.pathname.split('/').pop()+'">К графику</a></header><h1>Журнал событий</h1><p>Топик '+data.topic+'　•　'+data.raw+' сообщений　•　'+data.windows.length+' окон</p><table><tr><th>Время UTC</th><th>Датчик</th><th>Значение</th><th>Результат проверки</th></tr>'+events.map(e=>'<tr class="'+(e.c?'hot':'bad')+'"><td>'+fmt(e.ts)+'</td><td>'+e.sensor+'</td><td>'+(e.c??e.value)+' °C</td><td>'+(e.c?'Перегрев · выше 30 °C':'Выброс · вне диапазона')+'</td></tr>').join('')+'</table><p>Диапазон допустимых показаний от −40 до 60 °C. Выбросы исключены из расчёта средних.</p>'
+}else document.body.insertAdjacentHTML('beforeend','<p><a href="#events">Журнал событий →</a></p>')
+window.addEventListener('hashchange',()=>location.reload())
+</script></html>
